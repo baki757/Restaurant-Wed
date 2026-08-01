@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cart | Oiza Kitchen</title>
+
+    <!--==================== FAVICON ====================-->
+    <link rel="shortcut icon" href="assets/images/hero/logo.png" type="image/x-icon">
+
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"  href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com"  crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"  rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"  href="assets/css/cart.css">
+
+</head>
+
+<body>
+
+<header class="cart-header">
+
+    <div class="container">
+
+        <a href="menu.html" class="back-btn">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+        </a>
+
+        <h2>Your Order</h2>
+
+        <div class="table-box">
+
+            <i class="fa-solid fa-chair"></i>
+
+            <span id="tableNumber">
+
+                Table --
+
+            </span>
+
+        </div>
+
+    </div>
+
+</header>
+
+<main class="container">
+
+    <div id="cartItems">
+
+        <!-- JavaScript -->
+
+    </div>
+
+    <section class="summary">
+
+        <h3>Order Summary</h3>
+
+        <div class="summary-row">
+
+            <span>Subtotal</span>
+
+            <strong id="subtotal">
+
+                ₦0
+
+            </strong>
+
+        </div>
+
+        <div class="summary-row">
+
+            <span>Service Fee</span>
+
+            <strong>
+
+                ₦0
+
+            </strong>
+
+        </div>
+
+        <div class="summary-row total">
+
+            <span>Total</span>
+
+            <strong id="total">
+
+                ₦0
+
+            </strong>
+
+        </div>
+
+        <div class="summary-row">
+
+    <span>Total Items</span>
+
+    <strong id="totalItems">0</strong>
+
+</div>
+
+<div class="summary-row">
+
+    <span>VAT (7.5%)</span>
+
+    <strong id="vat">₦0</strong>
+
+</div>
+
+    </section>
+
+    <section class="payment">
+
+    <h3>Payment Method</h3>
+
+    <p class="payment-text">
+
+        Kindly complete your payment using any of the methods below.
+
+    </p>
+
+    <label class="payment-option">
+
+        <input
+            type="radio"
+            name="payment"
+            checked>
+
+        <i class="fa-solid fa-building-columns"></i>
+
+        Bank Transfer
+
+    </label>
+
+    <label class="payment-option">
+
+        <input
+            type="radio"
+            name="payment">
+
+        <i class="fa-solid fa-credit-card"></i>
+
+        Debit / Credit Card
+
+    </label>
+
+    <div class="bank-card">
+
+        <div class="bank-header">
+
+            <i class="fa-solid fa-wallet"></i>
+
+            <h4>Bank Transfer Details</h4>
+
+        </div>
+
+        <div class="bank-details">
+
+            <div class="bank-row">
+
+                <span>Bank Name</span>
+
+                <strong>Access Bank</strong>
+
+            </div>
+
+            <div class="bank-row">
+
+                <span>Account Name</span>
+
+                <strong>Oiza Kitchen</strong>
+
+            </div>
+
+            <div class="bank-row">
+
+                <span>Account Number</span>
+
+                <strong id="accountNumber">
+                    0123456789
+                </strong>
+
+            </div>
+
+        </div>
+
+                <button id="copyBtn">
+                    <i class="fa-regular fa-copy"></i>
+                    Copy Account Number
+                </button>
+
+    </div>
+
+    <button id="checkoutBtn">
+
+        <i class="fa-solid fa-lock"></i>
+
+        Proceed To Payment
+
+    </button>
+
+</section>
+
+</main>
+
+<script src="assets/js/cart.js"></script>
+
+</body>
+
+</html>

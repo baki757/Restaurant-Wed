@@ -1,0 +1,144 @@
+/*==================================================
+                RESET
+==================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --primary:#c62828;
+    --secondary:#ffb703;
+    --success:#16a34a;
+    --dark:#222;
+    --white:#fff;
+    --bg:#f4f6f9;
+    --shadow:0 15px 40px rgba(0,0,0,.12);
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#fff8f0,#f4f6f9);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.success-container{
+    width:100%;
+    max-width:600px;
+}
+
+.success-card{
+    background:var(--white);
+    border-radius:25px;
+    padding:50px 35px;
+    text-align:center;
+    box-shadow:var(--shadow);
+    animation:fadeUp .7s ease;
+}
+
+.success-icon{
+    width:110px;
+    height:110px;
+    margin:0 auto 25px;
+    border-radius:50%;
+    background:rgba(22,163,74,.12);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.success-icon i{
+    font-size:4rem;
+    color:var(--success);
+}
+
+.success-card h1{
+    margin-bottom:15px;
+    color:var(--dark);
+}
+
+.success-card p{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.order-info{
+    background:#fafafa;
+    border-radius:18px;
+    padding:25px;
+    margin-bottom:30px;
+}
+
+.info{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:18px;
+}
+
+.info:last-child{
+    margin-bottom:0;
+}
+
+.info span{
+    color:#777;
+}
+
+.info strong{
+    color:var(--primary);
+}
+
+#newOrder{
+    width:100%;
+    padding:16px;
+    border:none;
+    border-radius:50px;
+    background:var(--primary);
+    color:#fff;
+    cursor:pointer;
+    font-size:1rem;
+    font-weight:600;
+    transition:.3s;
+}
+
+#newOrder:hover{
+    background:#222;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+@media(max-width:600px){
+
+    .success-card{
+        padding:35px 25px;
+    }
+
+    .success-icon{
+        width:90px;
+        height:90px;
+    }
+
+    .success-icon i{
+        font-size:3rem;
+    }
+
+}
